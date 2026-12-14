@@ -1,0 +1,1 @@
+Store synthetic, non-secret test data here. Never store passwords, tokens, personal data or production customer records. Document data setup and cleanup requirements.

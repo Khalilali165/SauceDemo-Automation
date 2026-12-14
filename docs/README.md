@@ -1,0 +1,1 @@
+Store project-specific test plan, scope, scenarios, test cases, RTM, execution notes, bug reports, retest evidence and final QA summary here. Record actual observed results; never mark tests passed without execution.
